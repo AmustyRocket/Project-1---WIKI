@@ -1,0 +1,28 @@
+{% extends "encyclopedia/layout.html" %}
+
+{% block title %}
+    Create New Page
+{% endblock %}
+
+{% block body %}
+    <h1>Create New Page</h1>
+
+    <form action="{% url 'newpg'  %}" method="post">
+        {% csrf_token %}
+
+        <div>
+            <input type="text" name="title" placeholder="Title">
+        </div>
+        
+        
+        <div>
+            <textarea name="content" rows ="10" cols="80" placeholder ="MD file content"></textarea>
+        </div>
+
+        <input type="submit" name="Save">
+    
+    </form>
+            
+
+
+{% endblock %}
