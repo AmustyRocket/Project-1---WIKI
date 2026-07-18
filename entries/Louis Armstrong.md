@@ -1,0 +1,1 @@
+Louis Armstrong was a very famous trumpet player
